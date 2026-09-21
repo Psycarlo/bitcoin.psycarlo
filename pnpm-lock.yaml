@@ -15,8 +15,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3(jiti@2.6.1)(lightningcss@1.32.0)(rollup@4.60.1)(typescript@5.9.3)
       bitcoin-decoder:
-        specifier: ^0.8.0
-        version: 0.8.0(typescript@5.9.3)
+        specifier: ^0.9.0
+        version: 0.9.0(typescript@5.9.3)
       html5-qrcode:
         specifier: ^2.3.8
         version: 2.3.8
@@ -1036,8 +1036,8 @@ packages:
     resolution: {integrity: sha512-N3vz3rqikLEu0d6yQL8GTrSkpYb35NQKWMR7Hlza0lOj6ZOlvQ3Xr7N9Y+JPebaCVoEUHdBeBSuLxcHr71r+Lw==}
     engines: {node: '>=18.0.0'}
 
-  bitcoin-decoder@0.8.0:
-    resolution: {integrity: sha512-ekp0pYJVTHDMsYOtE8wXXlERziGb6niJGkyW7/xObm5y8RgZ79HVV5Kgbck1ciaviMHBr0a549gqzUJyK1wVKQ==}
+  bitcoin-decoder@0.9.0:
+    resolution: {integrity: sha512-P0VfCfixRnlWjPUr/uBcOwE0FJzNjw/a80Hu5iUXXEiABZg0YVvGeoD4j4VJHnGdRPByokHHioZnUJuBqeHGsw==}
     engines: {node: '>=22'}
 
   bitcoinjs-lib@7.0.1:
@@ -2864,7 +2864,7 @@ snapshots:
       uint8array-tools: 0.0.9
       varuint-bitcoin: 2.0.0
 
-  bitcoin-decoder@0.8.0(typescript@5.9.3):
+  bitcoin-decoder@0.9.0(typescript@5.9.3):
     dependencies:
       '@noble/curves': 2.3.0
       '@noble/hashes': 2.3.0
