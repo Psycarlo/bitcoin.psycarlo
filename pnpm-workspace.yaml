@@ -2,7 +2,7 @@ allowBuilds:
   esbuild: true
   sharp: true
 minimumReleaseAgeExclude:
-  - bitcoin-decoder@0.9.0
+  - bitcoin-decoder@0.11.0
 onlyBuiltDependencies:
   - esbuild
   - sharp
